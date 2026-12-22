@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Paleta de marca -->
+    <color name="marron_oscuro">#5B3A29</color> <!-- Títulos y texto -->
+    <color name="marron">#7A4E36</color>        <!-- Texto secundario -->
+    <color name="ocre">#C27C2C</color>          <!-- Botones y acentos -->
+    <color name="verde_pino">#2F6F62</color>    <!-- Enlaces y detalles -->
+    <color name="gris_piedra">#A8998A</color>   <!-- Texto de ayuda -->
+    <color name="crema">#F5EEE8</color>         <!-- Fondos -->
+    <color name="linea">#D9C3B0</color>         <!-- Bordes y separadores -->
 </resources>
