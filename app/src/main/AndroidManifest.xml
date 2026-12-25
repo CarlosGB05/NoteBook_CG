@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NoteBook_CG">
         <activity
+            android:name=".Gastos"
+            android:exported="false" />
+        <activity
             android:name=".Agenda"
             android:exported="false" />
         <activity

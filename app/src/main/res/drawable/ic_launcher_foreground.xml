@@ -1,60 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="88dp"
-    android:height="88dp"
+    android:width="108dp"
+    android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Sombra suave del bloc -->
-    <path
-        android:fillColor="#33000000"
-        android:pathData="M32,30H80V80Q80,84 76,84H36Q32,84 32,80Z" />
+    <!-- Todo el bloc reducido al 80 % y centrado: deja más fondo marrón alrededor.
+         Para cambiar el tamaño, modifica scaleX y scaleY (1.0 = tamaño original). -->
+    <group
+        android:pivotX="54"
+        android:pivotY="55"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateY="-1">
 
-    <!-- Hoja -->
-    <path
-        android:fillColor="@color/crema"
-        android:pathData="M30,34H78V78Q78,82 74,82H34Q30,82 30,78Z" />
+        <!-- Sombra suave del bloc -->
+        <path
+            android:fillColor="#33000000"
+            android:pathData="M32,30H80V80Q80,84 76,84H36Q32,84 32,80Z" />
 
-    <!-- Cabecera del bloc -->
-    <path
-        android:fillColor="@color/ocre"
-        android:pathData="M30,30Q30,26 34,26H74Q78,26 78,30V36H30Z" />
+        <!-- Hoja -->
+        <path
+            android:fillColor="@color/crema"
+            android:pathData="M30,34H78V78Q78,82 74,82H34Q30,82 30,78Z" />
 
-    <!-- Anillas -->
-    <path
-        android:fillColor="@color/marron_oscuro"
-        android:pathData="M40,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
-    <path
-        android:fillColor="@color/marron_oscuro"
-        android:pathData="M54,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
-    <path
-        android:fillColor="@color/marron_oscuro"
-        android:pathData="M68,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
+        <!-- Cabecera del bloc -->
+        <path
+            android:fillColor="@color/ocre"
+            android:pathData="M30,30Q30,26 34,26H74Q78,26 78,30V36H30Z" />
 
-    <!-- Letra C -->
-    <path
-        android:pathData="M51.4,47.2A9,9 0,1 0,51.4 58.8"
-        android:strokeColor="@color/verde_pino"
-        android:strokeWidth="3.6"
-        android:strokeLineCap="round" />
+        <!-- Anillas -->
+        <path
+            android:fillColor="@color/marron_oscuro"
+            android:pathData="M40,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
+        <path
+            android:fillColor="@color/marron_oscuro"
+            android:pathData="M54,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
+        <path
+            android:fillColor="@color/marron_oscuro"
+            android:pathData="M68,28.8a2.2,2.2 0,1 1,0 4.4a2.2,2.2 0,1 1,0 -4.4Z" />
 
-    <!-- Letra G -->
-    <path
-        android:pathData="M70.4,47.2A9,9 0,1 0,72.5 53L65,53"
-        android:strokeColor="@color/verde_pino"
-        android:strokeWidth="3.6"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
+        <!-- Letra C -->
+        <path
+            android:pathData="M51.4,47.2A9,9 0,1 0,51.4 58.8"
+            android:strokeColor="@color/verde_pino"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round" />
 
-    <!-- Líneas del bloc -->
-    <path
-        android:pathData="M36,70H72"
-        android:strokeColor="@color/linea"
-        android:strokeWidth="2"
-        android:strokeLineCap="round" />
-    <path
-        android:pathData="M36,75.5H60"
-        android:strokeColor="@color/linea"
-        android:strokeWidth="2"
-        android:strokeLineCap="round" />
+        <!-- Letra G -->
+        <path
+            android:pathData="M70.4,47.2A9,9 0,1 0,72.5 53L65,53"
+            android:strokeColor="@color/verde_pino"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Líneas del bloc -->
+        <path
+            android:pathData="M36,70H72"
+            android:strokeColor="@color/linea"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M36,75.5H60"
+            android:strokeColor="@color/linea"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+    </group>
 </vector>

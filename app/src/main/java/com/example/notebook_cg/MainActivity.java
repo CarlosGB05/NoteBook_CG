@@ -29,4 +29,9 @@ public class MainActivity extends AppCompatActivity {
         startActivity(intent);
     }
 
+    public void verGastos(View view) {
+        Intent intent = new Intent(this, Gastos.class);
+        startActivity(intent);
+    }
+
 }
