@@ -96,15 +96,44 @@
             app:strokeWidth="5dp">
 
             <TextView
-                android:layout_width="280dp"
+                android:layout_width="240dp"
                 android:layout_height="48dp"
                 android:background="@color/crema"
                 android:gravity="center"
-                android:text="Total Núm Añadidos: 70"
+                android:text="Total Números: 70"
                 android:textColor="@color/marron"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/añadirTelefono"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardCornerRadius="30dp"
+            app:cardElevation="4dp"
+            app:strokeColor="@color/gris_piedra"
+            app:strokeWidth="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@color/crema"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:contentDescription="Euro"
+                    android:src="@drawable/icon_add" />
+
+            </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
         <com.google.android.material.card.MaterialCardView

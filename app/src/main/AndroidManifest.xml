@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NoteBook_CG">
         <activity
+            android:name=".Tareas"
+            android:exported="false" />
+        <activity
+            android:name=".Habitos"
+            android:exported="false" />
+        <activity
             android:name=".Gastos"
             android:exported="false" />
         <activity

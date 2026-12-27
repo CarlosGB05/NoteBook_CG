@@ -34,4 +34,14 @@ public class MainActivity extends AppCompatActivity {
         startActivity(intent);
     }
 
+    public void verHabitos(View view) {
+        Intent intent = new Intent(this, Habitos.class);
+        startActivity(intent);
+    }
+
+    public void verTareas(View view) {
+        Intent intent = new Intent(this, Tareas.class);
+        startActivity(intent);
+    }
+
 }
